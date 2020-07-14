@@ -1,4 +1,11 @@
-|  TH  |  TH  |
+|  index  |  value  |
 | ---- | ---- |
-|  TD  |  TD  |
-|  TD  |  TD  |
+|  0  |  Gripper_x  |
+|  1  |  Gripper_y  |
+|  2  |  Gripper_z  |
+|  3  |  Gripper_roll  |
+|  4  |  Gripper_pitch  |
+|  5  |  Gripper_yow  |
+|  6  |  blockInGripper_x  |
+|  7  |  blockInGripper_y  |
+|  8  |  blockInGripper_z  |
